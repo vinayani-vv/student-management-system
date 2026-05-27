@@ -1,3 +1,3 @@
 # student-management-system# Collaborative Project
 
-This project demonstrates GitHub fork and pull request workflow.
+The project demonstrates GitHub fork and pull request workflow.
